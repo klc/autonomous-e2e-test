@@ -9,7 +9,7 @@
 **CRITICAL REQUIREMENT:** This skill heavily relies on the [Playwright Model Context Protocol (MCP)](https://github.com/mcp-community/playwright-mcp).
 For this skill to function, **the Playwright MCP server must be installed and active** in your environment. The skill uses advanced Playwright capabilities like `browser.route`, `browser.saveStorageState`, `browser.evaluate`, and DOM interaction to perform its tasks. Without the Playwright MCP, the skill will fail to execute.
 
-## Features (V4.1)
+## Features
 
 This skill goes beyond simple navigation. It provides true enterprise-grade testing features:
 
